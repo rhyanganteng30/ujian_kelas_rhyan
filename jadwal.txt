@@ -1,0 +1,11 @@
+Berikut contoh **jadwal pelajaran sederhana** dengan 5 baris (hari, mata pelajaran, dan jam).
+
+| Hari   | Mata Pelajaran   | Jam         |
+| ------ | ---------------- | ----------- |
+| Senin  | Matematika       | 07.00–08.30 |
+| Selasa | Bahasa Indonesia | 08.00–09.30 |
+| Rabu   | IPA              | 07.00–08.30 |
+| Kamis  | Bahasa Inggris   | 09.00–10.30 |
+| Jumat  | Informatika      | 07.30–09.00 |
+
+Kalau ingin dibuat dalam bentuk **HTML dan CSS untuk website**, saya juga bisa buatkan kodenya.
